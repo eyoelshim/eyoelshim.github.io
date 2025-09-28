@@ -1,0 +1,25 @@
+Assignment 1 — Personal Website (Checklist)
+
+Pages (16 pts)
+[x] index.html — headshot + intro
+[x] projects.html — 3 projects with at least one image each
+[x] resume.html — education, experience, honors/awards
+[x] fun.html — interesting info + media link
+
+Coherent CSS (4 pts)
+[x] css/styles.css — consistent theme using rem units
+
+Navigation (2 pts)
+[x] Header menu present on all pages; links work and are relative (e.g., projects.html)
+
+A/B Extras
+Responsive (4 pts)
+[x] Foundation 6 XY grid; fluid images; mobile tweaks
+
+Best Practices (4 pts)
+[x] Internal links/images use relative paths (e.g., images/headshot.jpg)
+[x] External links open in a new tab with target="_blank" rel="noopener"
+[x] Scalable fonts (rems) via html 62.5% + body 1.6rem
+[x] Images are resized to display size (placeholders at 600×600 and 1200×800)
+
+Expected score: 30/30

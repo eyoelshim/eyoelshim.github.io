@@ -1,0 +1,89 @@
+:root{
+  --bg:#ffffff;
+  --text:#111827;      /* near-black for body text */
+  --muted:#4b5563;     /* secondary text */
+  --brand:#2563eb;     /* accessible blue accent */
+  --brand-weak:#eff6ff;
+  --card:#ffffff;
+  --radius:1.0rem;
+  --border:#e5e7eb;
+}
+
+/* Base sizing: 1rem ≈ 10px */
+html{font-size:62.5%;}
+body{
+  font-size:1.6rem; margin:0; background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65;
+}
+*{box-sizing:border-box;}
+img{display:block;max-width:100%;height:auto;border-radius:.6rem;}
+
+/* Accessibility */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+.skip-link:focus{left:0;top:0;width:auto;height:auto;z-index:1000;background:#000;color:#fff;padding:.8rem 1rem;border-radius:.5rem;}
+
+/* Links (high contrast, consistent) */
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:#1d4ed8;text-decoration:underline;}
+a:visited{color:#1e40af;}
+a:active{color:#0b2b7e;}
+:focus-visible{outline:2px solid #93c5fd;outline-offset:2px;}
+
+/* Header/Nav */
+.site-header{border-bottom:1px solid var(--border);background:#fff;}
+.site-header .brand{color:var(--text);font-weight:700;font-size:1.9rem;letter-spacing:.2px;}
+.site-header .menu a{color:#374151;font-size:1.4rem;font-weight:600;}  /* <-- note the space after .site-header */
+.site-header .menu a[aria-current="page"]{color:#111827;border-bottom:2px solid #93c5fd;}
+
+/* Hero (solid white for readability) */
+.hero{padding:3.2rem 0;background:#fff;}
+.hero__title{font-size:2.8rem;margin:0 0 1rem;letter-spacing:.2px;}
+.lead{font-size:1.8rem;color:var(--muted);max-width:65ch;}
+
+/* Headshot: smaller, circular */
+.headshot{
+  width:100%; max-width:22rem; /* ~220px on large screens */
+  aspect-ratio:1/1; object-fit:cover; border-radius:50%;
+  border:1px solid var(--border); box-shadow:0 6px 18px rgba(17,24,39,.06);
+}
+
+/* Cards (white, subtle borders/shadow) */
+.card{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  overflow:hidden; box-shadow:0 4px 14px rgba(17,24,39,.05);
+}
+.card-section{padding:1.2rem;}
+.card h3{margin-top:.4rem;color:#111827;}
+.card p{color:#374151;}
+
+/* Page wrapper */
+.page{padding:2.5rem 0;}
+.page h1{font-size:2.2rem;margin-top:0;}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--border);padding:1rem 0;color:#6b7280;font-size:1.4rem;background:#fff;}
+.site-footer a{color:#374151;}
+
+/* Buttons */
+.button.primary{
+  background:var(--brand); color:#fff; border:1px solid #1d4ed8;
+  border-radius:999px; display:inline-block; padding:.9rem 1.4rem;
+}
+.button.primary:hover{background:#1d4ed8;border-color:#1e40af;}
+.button.hollow{
+  border:1.5px solid #93c5fd; border-radius:999px; color:#1e3a8a;
+  background:var(--brand-weak); display:inline-block; padding:.75rem 1.3rem;
+}
+.button.hollow:hover{background:#dbeafe;}
+
+/* Utility classes (from class demos) */
+#main-highlight{font-weight:700;}
+.highlight{background:var(--brand-weak);padding:.1rem .3rem;border-radius:.4rem;}
+.teal{color:teal;}
+
+/* Responsive tweaks */
+@media (max-width: 640px){
+  .hero{padding:2rem 0;}
+  .hero__title{font-size:2rem;}
+}
