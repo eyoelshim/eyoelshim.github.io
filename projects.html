@@ -12,7 +12,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <!-- Hidden checkbox MUST be a direct child of <header> -->
+  
   <input class="nav-toggle" id="nav-toggle" type="checkbox" />
 
   <div class="grid-container">
@@ -31,7 +31,7 @@
         </ul>
       </nav>
 
-      <!-- Mobile trigger (label toggles the checkbox above) -->
+      
       <div class="cell small-6 text-right hide-for-medium">
         <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
           <span></span><span></span><span></span>
@@ -40,7 +40,6 @@
     </div>
   </div>
 
-  <!-- Drawer + backdrop must be siblings of the checkbox too -->
   <label class="backdrop hide-for-medium" for="nav-toggle" aria-hidden="true"></label>
   <nav class="mobile-drawer hide-for-medium" aria-label="Mobile">
     <ul class="menu vertical">
@@ -105,8 +104,5 @@
 </article>
   </div>
 </main>
-
-<footer class="site-footer"><div class="grid-container"><p>© <span id="year"></span> Eyoel Woldehawariat</p></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
