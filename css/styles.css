@@ -1,10 +1,10 @@
 
 :root{
   --bg:#ffffff;
-  --text:#111827;        /* near-black for body text */
-  --muted:#4b5563;       /* secondary text */
-  --brand:#2563eb;       /* accessible blue accent */
-  --brand-weak:#eff6ff;  /* very light accent */
+  --text:#111827;        
+  --muted:#4b5563;       
+  --brand:#2563eb;       
+  --brand-weak:#eff6ff; 
   --card:#ffffff;
   --radius:1.0rem;
   --border:#e5e7eb;
