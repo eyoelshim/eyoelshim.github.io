@@ -36,6 +36,4 @@ Looking back, my non technical experiences carried just as much weight as my CS 
 
 ## Beyond graduation
 
-In January I start as an EMS Engineer at Geronimo Power, a renewable energy company. That feels like a natural continuation of this theme. Energy systems are a place where reliable data and trustworthy software directly affect communities and the environment, and the lessons from GreenStep and BlueOps about validating data and building for the people who depend on a system apply directly.
-
-To keep growing, I plan to keep building on the technical side with energy and industrial data systems, and keep working on my soft skills by owning projects and communicating clearly with people outside of tech. Down the road I am planning to go back for a master's degree after a few years of work. St. Thomas gave me the technical foundation, but more importantly it taught me to keep asking who my work is for, and that is the question I plan to keep asking.
+To keep growing, I plan to keep building on the technical side with data systems, and keep working on my soft skills by owning projects and communicating clearly with people outside of tech. Down the road I am planning to go back for a master's degree after a few years of work. St. Thomas gave me the technical foundation, but more importantly it taught me to keep asking who my work is for, and that is the question I plan to keep asking.
