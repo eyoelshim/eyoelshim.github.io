@@ -1,108 +1,185 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Projects — Eyoel Woldehawariat</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eyoel Woldehawariat | Projects</title>
+  <meta name="description" content="Projects by Eyoel Woldehawariat: GreenStep, YegnaBet, data engineering at BlueOps Partners, an NBA Hall of Fame predictor, and purchasing work at St. Thomas.">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  
-  <input class="nav-toggle" id="nav-toggle" type="checkbox" />
-
-  <div class="grid-container">
-    <div class="grid-x align-middle" style="padding:.9rem 0;">
-      <div class="cell small-6">
-        <a class="brand" href="index.html">Eyoel Woldehawariat</a>
-      </div>
-
-      <!-- Desktop nav -->
-      <nav class="cell small-6 show-for-medium" aria-label="Main">
-        <ul class="menu align-right">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="projects.html" aria-current="page">Projects</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="fun.html">Fun</a></li>
-        </ul>
-      </nav>
-
-      
-      <div class="cell small-6 text-right hide-for-medium">
-        <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
-          <span></span><span></span><span></span>
-        </label>
-      </div>
-    </div>
+  <div class="container nav">
+    <a class="brand" href="index.html">Eyoel Woldehawariat</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="fun.html">Fun</a></li>
+      </ul>
+    </nav>
   </div>
-
-  <label class="backdrop hide-for-medium" for="nav-toggle" aria-hidden="true"></label>
-  <nav class="mobile-drawer hide-for-medium" aria-label="Mobile">
-    <ul class="menu vertical">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html" aria-current="page">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="fun.html">Fun</a></li>
-    </ul>
-  </nav>
 </header>
 
+<main id="main">
+  <div class="container">
+    <section>
+      <h1>Projects</h1>
+      <p class="section-intro">Five projects, some in computer science and some that sit between tech, statistics, and business. Each one is labeled.</p>
+    </section>
 
-<main id="main" class="page">
-  <div class="grid-container">
-    <h1>Projects</h1>
+    <!-- 1. GreenStep -->
+    <article id="greenstep" class="project" aria-labelledby="greenstep-title">
+      <div class="project-media">
+        <img src="images/greenstep.png" alt="GreenStep landing page showing the headline Make your workplace greener, one action at a time, with cards for tracking actions, earning points, and competing with your team">
+      </div>
+      <div>
+        <span class="label label-cs">CS</span>
+        <h2 id="greenstep-title">GreenStep, Senior Capstone</h2>
+        <p class="summary">A sustainability challenge app for our community partner. Our team moved it onto one Next.js and Prisma stack, and I owned the Users views and the RBAC work.</p>
 
-    <article id="flowmap" class="project">
-      <div class="grid-x grid-margin-x">
-        <div class="cell small-12 medium-6">
-          <img src="images/project1.jpg" alt="Power BI route visualization">
-        </div>
-        <div class="cell small-12 medium-6">
-          <h2>Power BI Flowmap Visual</h2>
-          <p><strong>Purpose:</strong> Visualize origin-destination routes with aggregated metrics and interactive popups for a 3PL logistics company.</p>
-          <p><strong>My role:</strong> Implemented coordinate aggregation, dynamic line width, and performance tweaks for large datasets.</p>
-          <ul class="tags"><li>Power BI</li><li>Mapping</li><li>Node.js</li></ul>
+        <h3>Situation</h3>
+        <p>Our four-person team worked with the MPCA (GreenStep Cities) to improve a sustainability challenge app for their community. The admin console and the user app ran on separate stacks with separate databases.</p>
+
+        <h3>Obstacle</h3>
+        <p>The partner was worried about how the app would scale, and the admin console was running on Supabase's limited free tier.</p>
+
+        <h3>Action</h3>
+        <p>We standardized on Next.js, Clerk, Prisma, Neon Postgres, and Vercel, and rebuilt the admin console on that stack. A lot of this came down to teamwork, since four people were changing the same codebase at once. My part was building the Users views and handling role-based access control (RBAC) testing and hardening, so admins could only see and change what their role allowed.</p>
+
+        <h3>Result</h3>
+        <p>By the end of the semester, the rebuilt admin console was a fully functioning MVP running on the same stack and database as the user app. We presented it to our community partners at MPCA, and the project is set up for the next capstone team to build on and refine.</p>
+
+        <ul class="tags" aria-label="Keywords">
+          <li>Next.js</li>
+          <li>Prisma</li>
+          <li>RBAC</li>
+          <li>teamwork</li>
+          <li>sustainability</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 2. YegnaBet -->
+    <article id="yegnabet" class="project" aria-labelledby="yegnabet-title">
+      <div class="project-media">
+        <img src="images/yegnabet.png" alt="YegnaBet landing page with the headline Property management, built for Ethiopia, made for diaspora landlords too, next to a sample dashboard showing rent collected and paid, due, and late tenants">
+      </div>
+      <div>
+        <span class="label label-cs">CS</span>
+        <h2 id="yegnabet-title">YegnaBet</h2>
+        <p class="summary">A multi-tenant property management platform I built solo and launched myself. It handles rent payments for landlords in Ethiopia and the diaspora.</p>
+
+        <h3>Situation</h3>
+        <p>Ethiopian and diaspora property owners didn't have a good way to manage their rentals and collect payments across the US and Ethiopia.</p>
+
+        <h3>Obstacle</h3>
+        <p>I built it on my own, and it had to deal with two currencies, two payment systems, and sensitive tenant data from day one.</p>
+
+        <h3>Action</h3>
+        <p>I built a multi-tenant platform with Next.js, TypeScript, Prisma, and PostgreSQL. Landlords and tenants get role-based access, sensitive data is encrypted, and I integrated Chapa so tenants in Ethiopia can make payments locally. I also ran my own product launch, with an email campaign and analytics to see what was working.</p>
+
+        <h3>Result</h3>
+        <p>Nearly 600 people signed up, including organic users from Ethiopia who found it on their own.</p>
+
+        <ul class="tags" aria-label="Keywords">
+          <li>Next.js</li>
+          <li>PostgreSQL</li>
+          <li>multi-tenant</li>
+          <li>payments</li>
+          <li>product launch</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://yegnabetpms.com/" target="_blank" rel="noopener">Visit live site</a>
         </div>
       </div>
     </article>
 
-    <hr/>
+    <!-- 3. BlueOps -->
+    <article id="blueops" class="project" aria-labelledby="blueops-title">
+      <div class="project-media">
+        <img src="images/project3.jpg" alt="Azure monitoring dashboard with charts of pipeline requests, response times, and availability">
+      </div>
+      <div>
+        <span class="label label-noncs">Non CS / Interdisciplinary: CS + business</span>
+        <h2 id="blueops-title">Data Engineering Intern, EBM Software / BlueOps Partners</h2>
+        <p class="summary">Summer 2025. I built Azure Data Factory pipelines and Power BI monitoring for a private equity consulting firm whose work supports M&amp;A due diligence. The monitoring cut pipeline failures by 30%.</p>
 
-    <article id="nba" class="project">
-      <div class="grid-x grid-margin-x">
-        <div class="cell small-12 medium-6">
-          <img src="images/project2.jpg" alt="ML charts for NBA">
-        </div>
-        <div class="cell small-12 medium-6">
-          <h2>NBA Hall of Fame Predictor</h2>
-          <p><strong>Purpose:</strong> Predict HOF induction using career &amp; playoff stats.</p>
-          <p><strong>My role:</strong> Cleaned data, engineered features (WS, VORP, PER), trained multiple models; compared with ROC/AUC.</p>
-          <ul class="tags"><li>Python</li><li>ML</li><li>Metrics</li></ul>
-        </div>
+        <h3>What I was trying to do</h3>
+        <p>Early in my internship, I was building an Azure Data Factory pipeline to move data from a client's ERP system into the data lake so the consulting team could use it for analysis and reporting.</p>
+
+        <h3>What didn't go as planned</h3>
+        <p>The pipeline ran and showed as successful, so I assumed the job was done. But I hadn't checked the data itself. Some records were missing and a few fields didn't line up with the source, and a teammate caught it during review before it reached any reports. A green checkmark only meant the pipeline ran, not that the data was right, and I was the one who skipped the check.</p>
+
+        <h3>What I learned and do differently now</h3>
+        <p>Now I validate the data, not just the job status. I compare row counts and key fields against the source, add checks that flag missing or unexpected data, and build monitoring in from the start. That habit carried into the Power BI and Azure Monitor dashboards I built later, which helped cut pipeline failures by 30%.</p>
+
+        <ul class="tags" aria-label="Keywords">
+          <li>Azure Data Factory</li>
+          <li>Power BI</li>
+          <li>monitoring</li>
+          <li>M&amp;A</li>
+        </ul>
       </div>
     </article>
 
-    <hr/>
+    <!-- 4. NBA Hall of Fame Predictor -->
+    <article id="nba" class="project" aria-labelledby="nba-title">
+      <div class="project-media">
+        <img class="contain" src="images/project2.jpg" alt="Illustration of a basketball next to a bar chart with a checkmark, labeled NBA HOF Predictor">
+      </div>
+      <div>
+        <span class="label label-noncs">Non CS: Applied Statistics minor</span>
+        <h2 id="nba-title">NBA Hall of Fame Predictor</h2>
+        <p class="summary">A statistics project for my Applied Statistics minor: predicting whether an NBA player makes the Hall of Fame from career and playoff stats.</p>
 
-    <article id="azure-monitor" class="project">
-  <div class="grid-x grid-margin-x">
-    <div class="cell small-12 medium-6">
-      <img src="images/project3.jpg"
-           alt="Azure Pipeline Monitor Dashboard — tiles, alerts, and run trend chart">
-    </div>
-    <div class="cell small-12 medium-6">
-      <h2>Azure Pipeline Monitor Dashboard</h2>
-      <p><strong>Purpose:</strong> Operational dashboard to track Data Factory pipeline health—success/failure counts, run trends, alerting, and latency KPIs—so issues surface fast.</p>
-      <p><strong>My role:</strong> Modeled Log Analytics data, designed DAX measures (success rate, MTTR), and built a clean, responsive dashboard with drill-downs for failing pipelines.</p>
-      <ul class="tags"><li>Azure</li><li>ADF</li><li>Monitoring</li><li>Power BI</li></ul>
-    </div>
-  </div>
-</article>
+        <h3>What I did</h3>
+        <p>I cleaned the player data and did feature engineering with advanced stats like Win Shares (WS), Value Over Replacement Player (VORP), and Player Efficiency Rating (PER). I used logistic regression as my main model because it gives a probability for each player and the coefficients are easy to interpret. I built it in Python, compared it against other models, and evaluated all of them with ROC curves and AUC.</p>
+
+        <h3>Why it's statistics work</h3>
+        <p>Most of the effort went into the statistics side: picking features that actually separate Hall of Famers from everyone else, checking what the model was really learning, and using ROC/AUC to judge it fairly when only a small share of players get in.</p>
+
+        <ul class="tags" aria-label="Keywords">
+          <li>statistics</li>
+          <li>logistic regression</li>
+          <li>Python</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 5. Purchasing Assistant -->
+    <article id="purchasing" class="project" aria-labelledby="purchasing-title">
+      <div class="project-media">
+        <img class="contain" src="images/purchasing.svg" alt="Icon of a clipboard with a checked list, representing vendor records">
+      </div>
+      <div>
+        <span class="label label-noncs">Non CS</span>
+        <h2 id="purchasing-title">Purchasing Assistant, UST Purchasing Department</h2>
+        <p class="summary">Vendor management for the University of St. Thomas, where small mistakes turn into payment problems.</p>
+
+        <h3>What I do</h3>
+        <p>I manage more than 100 vendor records every month in Ellucian Banner. That means checking contracts and W-9s and catching compliance issues before any payment goes out.</p>
+
+        <h3>What it taught me</h3>
+        <p>This job is mostly attention to detail. One wrong tax ID or missing form can hold up a payment or create a real problem for the university, so I learned to slow down, double check, and follow up with vendors until everything is right.</p>
+
+        <ul class="tags" aria-label="Keywords">
+          <li>compliance</li>
+          <li>attention to detail</li>
+          <li>vendor management</li>
+        </ul>
+      </div>
+    </article>
+
   </div>
 </main>
+
+<footer class="site-footer">
+  <div class="container">&copy; 2026 Eyoel Woldehawariat</div>
+</footer>
 </body>
 </html>

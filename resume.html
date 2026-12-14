@@ -1,132 +1,48 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Resume — Eyoel Woldehawariat</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eyoel Woldehawariat | Resume</title>
+  <meta name="description" content="Resume of Eyoel Woldehawariat.">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  
-  <input class="nav-toggle" id="nav-toggle" type="checkbox" />
-  <div class="grid-container">
-    <div class="grid-x align-middle" style="padding:.9rem 0;">
-      <div class="cell small-6"><a class="brand" href="index.html">Eyoel Woldehawariat</a></div>
-
-      <nav class="cell small-6 show-for-medium" aria-label="Main">
-        <ul class="menu align-right">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="resume.html" aria-current="page">Resume</a></li>
-          <li><a href="fun.html">Fun</a></li>
-        </ul>
-      </nav>
-
-      <div class="cell small-6 text-right hide-for-medium">
-        <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
-          <span></span><span></span><span></span>
-        </label>
-      </div>
-    </div>
+  <div class="container nav">
+    <a class="brand" href="index.html">Eyoel Woldehawariat</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html" aria-current="page">Resume</a></li>
+        <li><a href="fun.html">Fun</a></li>
+      </ul>
+    </nav>
   </div>
-  <label class="backdrop hide-for-medium" for="nav-toggle" aria-hidden="true"></label>
-  <nav class="mobile-drawer hide-for-medium" aria-label="Mobile">
-    <ul class="menu vertical">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html" aria-current="page">Resume</a></li>
-      <li><a href="fun.html">Fun</a></li>
-    </ul>
-  </nav>
 </header>
 
-<main id="main" class="page">
-  <div class="grid-container">
+<main id="main">
+  <div class="container">
+    <div class="resume-head">
+      <div>
+        <h1>Resume</h1>
+        <p>You can read it below or download a copy.</p>
+      </div>
+      <a class="btn btn-primary" href="resume.pdf" download>Download PDF</a>
+    </div>
 
-    
-    <header style="margin-bottom:1.2rem">
-      <h1 style="margin:0 0 .2rem 0">Eyoel Woldehawariat</h1>
-      <p class="muted" style="margin:0">
-        <a href="mailto:eyoelswoldehawariat@gmail.com">eyoelswoldehawariat@gmail.com</a> ·
-        <a href="tel:+17633576847">+1 (763) 357-6847</a>
-      </p>
-    </header>
-
- 
-    <section>
-      <h2>Education</h2>
-      <p><strong><a href="https://www.stthomas.edu/" target="_blank" rel="noopener">University of St. Thomas</a></strong>, Saint Paul, MN — <em>B.S. Computer Science</em> (Minor: Applied Statistics) · Expected May 2026</p>
-      <p class="muted">Relevant Coursework: Data Structures &amp; Algorithms, OOP Design, Applied Regression, Multivariable Analysis, Data Engineering, Machine Learning</p>
-    </section>
-
-
-    <section>
-      <h2>Experience</h2>
-
-      <h3>Data Analyst &amp; Data Engineering Intern — EBM Software / BlueOps Partners, Minneapolis, MN <span class="muted">· Jun 2025 – Sep 2025</span></h3>
-      <ul>
-        <li>Partnered with consultants in a private-equity focused environment; analyses supported due diligence, financial modeling, and strategy in multimillion-dollar M&amp;A work.</li>
-        <li>Built scalable ingestion with Azure Data Factory, Alteryx, and Microsoft Fabric, integrating ERP and on-prem legacy systems into ADLS Gen2.</li>
-        <li>Designed standardized data models and reporting layers powering banker, FP&amp;A, and analyst dashboards.</li>
-        <li>Implemented real-time monitoring in Power BI &amp; Azure Monitor, reducing pipeline failures by ~30%.</li>
-        <li>Delivered financial insights (normalized P&amp;L, working capital, segmentation) used in M&amp;A databooks and board materials.</li>
-      </ul>
-
-      <h3>Web Development Intern — University of St. Thomas, Marketing &amp; Communications <span class="muted">· May 2023 – Present</span></h3>
-      <ul>
-        <li>Developed custom widgets (calculators, RSS feeds, AI tools) using HTML/CSS/JavaScript.</li>
-        <li>Led UI/UX enhancements that increased engagement on high-traffic internal pages by ~20%.</li>
-      </ul>
-
-      <h3>Purchasing Assistant — University of St. Thomas <span class="muted">· Nov 2022 – Present</span></h3>
-      <ul>
-        <li>Onboarded 100+ vendors monthly in Ellucian Banner, ensuring contracts, W-9s, and payment compliance.</li>
-        <li>Coordinated with vendors to streamline requisitions and invoices, improving payment turnaround.</li>
-        <li>Handled confidential data (SSNs, EINs) with strict compliance and professionalism.</li>
-      </ul>
-    </section>
-
-    
-    <section>
-      <h2>Projects</h2>
-
-      <h3>End-to-End Azure Data Engineering Pipeline</h3>
-      <ul>
-        <li>Automated on-prem SQL → Azure Data Lakehouse (bronze/silver/gold) with Databricks (PySpark), warehoused in Synapse, visualized in Power BI.</li>
-        <li>ADF: Lookup + ForEach to dynamically ingest all tables; parameterized outputs for schema/table partitioning.</li>
-        <li><strong>Outcome:</strong> Production-style daily pipeline demonstrating lakehouse design, orchestration, governance, and BI consumption.</li>
-      </ul>
-
-      <h3>Interactive Route Visualization — Power BI Custom Visual</h3>
-      <ul>
-        <li>Custom visual built with Mapbox GL JS, Node.js, and TypeScript for real-time analysis of thousands of delivery routes.</li>
-        <li>Dynamic line thickness, directionality, and hover popups for utilization, bottlenecks, and top customers.</li>
-        <li>Reduced manual reporting by ~40%, replacing static sheets with interactive dashboards for supply-chain decisions.</li>
-      </ul>
-
-      <h3>Azure Data Pipeline Monitoring Dashboard</h3>
-      <ul>
-        <li>Observability platform for ADF pipelines supporting financial due diligence and FP&amp;A workflows.</li>
-        <li>Automated ingestion via Azure Log Analytics + Functions; dashboards in Power BI/Azure Monitor for execs and engineers.</li>
-        <li>Enabled proactive failure detection, cutting incident resolution time by ~25%.</li>
-      </ul>
-    </section>
-
-
-    <section>
-      <h2>Skills</h2>
-      <p><strong>Languages:</strong> Python, Java, C++, SQL, R, JavaScript, Git, HTML/CSS</p>
-      <p><strong>Frameworks &amp; Tools:</strong> React, Django, Power BI, Azure Data Factory, Microsoft Fabric, Alteryx, Mapbox GL JS</p>
-      <p><strong>Cloud &amp; Data Engineering:</strong> Azure Databricks (PySpark), Azure Synapse, ADLS Gen2, Azure Key Vault, Entra ID (Azure AD RBAC), Lakehouse (bronze/silver/gold), ETL, data modeling, warehousing, batch &amp; streaming ingestion, Apache Airflow, DAX</p>
-    </section>
-
+    <object class="resume-frame" data="resume.pdf" type="application/pdf" aria-label="Resume of Eyoel Woldehawariat (PDF)">
+      <p>Your browser can't show the PDF here. <a href="resume.pdf">Open the resume</a> instead.</p>
+    </object>
   </div>
 </main>
 
+<footer class="site-footer">
+  <div class="container">&copy; 2026 Eyoel Woldehawariat</div>
+</footer>
 </body>
 </html>

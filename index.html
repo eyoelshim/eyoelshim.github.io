@@ -1,108 +1,117 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Eyoel Woldehawariat — Home</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eyoel Woldehawariat | About</title>
+  <meta name="description" content="Eyoel (Eyu) Woldehawariat, Computer Science student at the University of St. Thomas. Software, data engineering, and product work.">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  
-  <input class="nav-toggle" id="nav-toggle" type="checkbox" />
-
-  <div class="grid-container">
-    <div class="grid-x align-middle" style="padding:.9rem 0;">
-      <div class="cell small-6">
-        <a class="brand" href="index.html">Eyoel Woldehawariat</a>
-      </div>
-
-      
-      <nav class="cell small-6 show-for-medium" aria-label="Main">
-        <ul class="menu align-right">
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="fun.html">Fun</a></li>
-        </ul>
-      </nav>
-
-      
-      <div class="cell small-6 text-right hide-for-medium">
-        <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
-          <span></span><span></span><span></span>
-        </label>
-      </div>
-    </div>
+  <div class="container nav">
+    <a class="brand" href="index.html">Eyoel Woldehawariat</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="fun.html">Fun</a></li>
+      </ul>
+    </nav>
   </div>
-
-  
-  <label class="backdrop hide-for-medium" for="nav-toggle" aria-hidden="true"></label>
-  <nav class="mobile-drawer hide-for-medium" aria-label="Mobile">
-    <ul class="menu vertical">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="fun.html">Fun</a></li>
-    </ul>
-  </nav>
 </header>
 
-
 <main id="main">
-  <section class="hero">
-    <div class="grid-container">
-      <div class="grid-x grid-margin-x align-middle">
-        <div class="cell small-12 medium-4">
-          <img class="headshot" src="images/headshot.jpg" alt="Eyoel Woldehawariat">
-        </div>
-        <div class="cell small-12 medium-8">
-          <h1 class="hero__title">I build simple tools for hard data problems.</h1>
-          <p class="lead">My name is Eyu I am senior majoring in Computer Science and Applied Statistics at the University of St. Thomas. Working towards being a Data Engineer and Software Engineer.</p>
-            <a class="button primary" href="projects.html">See my projects</a>
-            <a class="button hollow" href="resume.html">View my resume</a>
-          </p>
+  <div class="container">
+
+    <section class="hero" aria-labelledby="about-title">
+      <img class="headshot" src="images/headshot.jpg" alt="Headshot of Eyoel Woldehawariat">
+      <div>
+        <span class="eyebrow">Computer Science, University of St. Thomas</span>
+        <h1 id="about-title">Hi, I'm Eyoel. Most people call me Eyu.</h1>
+        <p class="meta">B.S. Computer Science, Applied Statistics minor. Graduating December 2026.</p>
+        <p class="lead">I build real software, and I understand the business it has to serve. I've spent three and a half years as a web developer at St. Thomas, I launched my own SaaS product, YegnaBet, and I've done data engineering for a consulting firm that supports M&amp;A deals. That mix taught me to ship things people actually use and to care about why they need them. Outside of work, I'm usually cooking something new or planning my next trip.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="projects.html">See my projects</a>
+          <a class="btn btn-ghost" href="resume.html">View my resume</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="featured page">
-    <div class="grid-container">
-      <h2>Featured Work</h2>
-      <div class="grid-x grid-margin-x">
-        <article class="cell small-12 medium-4 card">
-          <img src="images/project1.jpg" alt="Power BI flowmap visual">
-          <div class="card-section">
-            <h3>Power BI Flowmap Visual</h3>
-            <p>OD routes with hover metrics and popups; tuned for large datasets.</p>
-            <a href="projects.html#flowmap">Details</a>
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Technical</h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>Next.js</li>
+            <li>PostgreSQL</li>
+            <li>Prisma</li>
+            <li>Azure Data Factory</li>
+            <li>Databricks</li>
+            <li>Power BI</li>
+            <li>Git</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Professional</h3>
+          <ul class="tags">
+            <li>Project management</li>
+            <li>Stakeholder communication</li>
+            <li>Teamwork</li>
+            <li>Attention to detail</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured work</h2>
+      <p class="section-intro">A few things I'm proud of. The full write-ups are on the <a href="projects.html">Projects</a> page.</p>
+      <div class="cards">
+        <a class="card" href="projects.html#greenstep">
+          <img src="images/greenstep.png" alt="GreenStep landing page with the headline Make your workplace greener, one action at a time">
+          <div class="card-body">
+            <span class="label label-cs">CS</span>
+            <h3>GreenStep, Senior Capstone</h3>
+            <p>Rebuilt the admin console for a sustainability challenge app with a four-person team.</p>
+            <span class="card-link">Read more</span>
           </div>
-        </article>
-        <article class="cell small-12 medium-4 card">
-          <img src="images/project2.jpg" alt="NBA model">
-          <div class="card-section">
-            <h3>NBA HOF Predictor</h3>
-            <p>Compared models; logistic baseline with solid AUC.</p>
-            <a href="projects.html#nba">Details</a>
+        </a>
+        <a class="card" href="projects.html#yegnabet">
+          <img src="images/yegnabet.png" alt="YegnaBet landing page with the headline Property management, built for Ethiopia, next to a sample rent dashboard">
+          <div class="card-body">
+            <span class="label label-cs">CS</span>
+            <h3>YegnaBet</h3>
+            <p>A property management SaaS I built and launched on my own for Ethiopian and diaspora landlords.</p>
+            <span class="card-link">Read more</span>
           </div>
-        </article>
-        <article class="cell small-12 medium-4 card">
-        <img src="images/project3.jpg" alt="Azure Pipeline Monitor Dashboard">
-        <div class="card-section">
-        <h3>Azure Pipeline Monitor</h3>
-        <p>Success/fail tiles, alerting, and run trends for ADF pipelines.</p>
-        <a href="projects.html#azure-monitor">Details</a>
+        </a>
+        <a class="card" href="projects.html#blueops">
+          <img src="images/project3.jpg" alt="Azure monitoring dashboard with charts of pipeline requests, response times, and availability">
+          <div class="card-body">
+            <span class="label label-noncs">Non CS / Interdisciplinary</span>
+            <h3>Data Engineering Intern, BlueOps Partners</h3>
+            <p>Azure data pipelines and Power BI monitoring for M&amp;A due diligence work.</p>
+            <span class="card-link">Read more</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
   </div>
-</article>
-
-      </div>
-    </div>
-  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="container">&copy; 2026 Eyoel Woldehawariat</div>
+</footer>
 </body>
 </html>
-    
